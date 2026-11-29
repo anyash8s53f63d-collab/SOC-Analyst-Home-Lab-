@@ -24,7 +24,7 @@ Day            Work                                 Deliverable
 2        Install Splunk Enterprise         Splunk Web accessible
 3        Configure receiving port           Port 9997 enabled
 4     Install Windows Forwarder               Windows connected
-5      Install Ubuntu Forwarder            Linux connected        currently here17nov;
+5      Install Ubuntu Forwarder            Linux connected        
 6     Configure Windows logs              Security events indexed
 7
 Configure Linux logs
@@ -37,7 +37,7 @@ Windows detection rules
 Detection queries
 10
 Linux detection rules
-Detection queries
+Detection queries         done30nov
 11
 Configure alerts
 Alert evidence
