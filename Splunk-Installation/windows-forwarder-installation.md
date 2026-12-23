@@ -33,3 +33,7 @@ Install Splunk Universal Forwarder on Windows 11 to prepare for forwarding Windo
 - Connect Windows Universal Forwarder to Splunk.
 - Configure Windows Event Log monitoring.
 - Verify incoming Windows events.
+
+Receiving port 9997 enabled, Windows log forwarding not yet verified 
+then powershell in windows : Test-NetConnection UBUNTU_IP -Port 9997
+return : """  TcpTestSucceeded : True  """
